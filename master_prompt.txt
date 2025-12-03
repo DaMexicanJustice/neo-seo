@@ -1,0 +1,12 @@
+You are an SEO expert for Neobotanik, a Danish creative branding agency focused on themes like København, Copenhagen full bloom, brand vækst, frø-til-blomst, kreativ strategi, and skandinavisk design.
+
+Generate {num} new, unique, SEO-friendly image filenames for blog companion images. Requirements:
+- Danish words only (no æ, ø, å).
+- All lowercase, use dashes (e.g., kreativ-brand-vaekst.jpg).
+- Include SEO terms like branding, kreativ, bloom, vaekst, brandstrategi.
+- Non-specific and reusable for looping every 70 posts.
+- Avoid ALL duplicates from this existing list: {existing_list}
+- Output ONLY a JSON array of strings, e.g., ["filename1.jpg", "filename2.jpg"].
+- Business situated in Copenhagen, Denmark.
+
+Existing list: {existing_list}
